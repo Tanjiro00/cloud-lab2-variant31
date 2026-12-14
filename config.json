@@ -1,0 +1,12 @@
+{
+  "variant": 31,
+  "algorithm": "Chord",
+  "nodes": 1000,
+  "requests_per_scenario": 19950,
+  "failure_nodes": 40,
+  "duration_s": 1800,
+  "maintenance_interval_s": 30,
+  "key_bits": 20,
+  "timeout_ms": 30000,
+  "seed": 311216
+}
